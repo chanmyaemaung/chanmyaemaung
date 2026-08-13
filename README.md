@@ -39,11 +39,11 @@
 <img src="https://skillicons.dev/icons?i=react,vue,angular,html,css,js,ts&theme=light" alt="Frontend Technologies" />
 
 ### Backend Development  
-<img src="https://skillicons.dev/icons?i=php,nodejs,java&theme=light" alt="Backend Technologies" />
+<img src="https://skillicons.dev/icons?i=php,nodejs&theme=light" alt="Backend Technologies" />
 
 ### Frameworks & Libraries
-<img src="https://skillicons.dev/icons?i=laravel,wordpress,express,nestjs,spring&theme=light" alt="Frameworks" />
-<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white" alt="Spring Boot" />
+<img src="https://skillicons.dev/icons?i=laravel,wordpress,express,nestjs&theme=light" alt="Frameworks" />
+<!-- <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white" alt="Spring Boot" /> -->
 
 ### E-commerce & CMS
 <img src="https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white" alt="WooCommerce" />
@@ -62,10 +62,10 @@
   
 <img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="400" alt="Night Coding" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(139, 92, 246, 0.3);" />
 
-*"The best time to code is when the world is quiet and your mind is loud with ideas."*
+*"The best time to code is when the world is quiet, and your mind is loud with ideas."*
 
-**Languages I speak fluently:** JavaScript • PHP • Java • TypeScript  
-**Frameworks I love:** React • Angular • Laravel • Spring Boot  
+**Languages I speak fluently:** JavaScript • PHP <br/>
+**Frameworks I love:** React • Vue • Angular • Laravel <br/>
 **E-commerce Platforms:** WooCommerce & Shopify Plus
 
 </div>
